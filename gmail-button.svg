@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="181" height="50" viewBox="0 0 181 50">
+  
+  <rect x="1" y="1" width="179" height="48" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.5" />
+
+  
+  <g transform="translate(20, 13)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="3" width="26" height="18" rx="3.5" fill="#FFDD00" stroke="#FFDD00" stroke-width="2" />
+    <path d="M2.5 5.5 L14 14.5 L25.5 5.5" stroke="#161B22" stroke-width="2.4" />
+  </g>
+
+  
+  <text x="111" y="30" text-anchor="middle" fill="#F0F6FC" font-family="&#39;Segoe Print&#39;, &#39;Comic Sans MS&#39;, &#39;Chalkboard SE&#39;, cursive, sans-serif" font-size="16" font-weight="700">
+    Email me
+  </text>
+</svg>
