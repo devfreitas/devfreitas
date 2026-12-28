@@ -9,7 +9,7 @@
 
 <p align="center">
     I spend most of my time building <b>web applications</b> and exploring new ideas through <b>side projects</b>.<br><br>
-    Currently, I am developing <a href="https://tessera-twbm.onrender.com/">Tessera</a>, an online tabletop RPG platform featuring private campaigns,<br>
+    Currently, I am developing <a href="https://tessera-twbm.onrender.com/"><b>Tessera</b></a>, an online tabletop RPG platform featuring private campaigns,<br>
     a real-time interactive board, dice rolling, and complete tools for Game Masters and players,<br>
     as well as <b>Cenaculum</b>, a social app for managing themed clubs with discussions,<br>
     polls, notes, meetups, and communication in a single collaborative space.<br><br>
@@ -21,14 +21,11 @@
 
 ##
 <div align="center">
-  <br><br>
-<div align="center">
+  <br>
   <a href="https://buymeacoffee.com/devfreitas" target="_blank">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="46">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="181" height="50" align="top">
   </a>
-  &nbsp;&nbsp;&nbsp;
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=freitassrafa2006@gmail.com" target="_blank">
-    <img src="./gmail-button.svg" alt="Email me" height="46">
+    <img src="./gmail-button.svg" alt="Email me" width="181" height="50" align="top">
   </a>
-</div>
 </div>
