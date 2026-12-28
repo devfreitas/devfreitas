@@ -22,7 +22,13 @@
 ##
 <div align="center">
   <br><br>
+<div align="center">
   <a href="https://buymeacoffee.com/devfreitas" target="_blank">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 50px !important;width: 181px !important;" >
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="46">
   </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=freitassrafa2006@gmail.com" target="_blank">
+    <img src="./gmail-button.svg" alt="Email me" height="46">
+  </a>
+</div>
 </div>
