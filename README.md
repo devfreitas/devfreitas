@@ -25,7 +25,7 @@
   <a href="https://buymeacoffee.com/devfreitas" target="_blank">
     <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="181" height="50" align="top">
   </a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=freitassrafa2006@gmail.com" target="_blank">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=devfreitas@tutamail.com" target="_blank">
     <img src="./gmail-button.svg" alt="Email me" width="181" height="50" align="top">
   </a>
 </div>
